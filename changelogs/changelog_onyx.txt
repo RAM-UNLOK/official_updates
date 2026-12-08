@@ -3,6 +3,16 @@ Build type: Stable
 Device: POCO F7
 Device maintainer: Kaveer
 
+===== 07 December 2026 =====
+
+- Synced latest upstream source changes
+- Fixed Ripple animation behavior
+- Resolved Dolby audio-related issues
+- Re-added Gamebar support
+- Fixed missing 5G status bar icon
+- Improved overall system stability
+- Applied latest upstream optimizations
+
 ===== 17 November 2026 =====
 
 * Improved CPU efficiency by restricting background tasks to efficiency cores

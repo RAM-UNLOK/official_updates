@@ -1,20 +1,20 @@
 {
   "response": [
     {
-      "datetime": 1794683159,
-      "filename": "CloverProject-4.1-20261114-OFFICIAL-onyx-GMS.zip",
-      "id": "0c7c112771a5e63c469341fc8859006722ec4d8c57220ad1dc1b01dec3c6bc97",
-      "md5": "5cbf3bde28e8ac4e816b4a93c27a976c",
-      "size": 4313379782,
-      "url": "https://ota.thecloverproject.com/onyx/4.1/CloverProject-4.1-20261114-OFFICIAL-onyx-GMS.zip",
-      "version": "4.1",
+      "datetime": 1796627942,
+      "filename": "CloverProject-4.2-20261207-OFFICIAL-onyx-GMS.zip",
+      "id": "088f5873989b5299864f25d3829e229df971339abe512cd728ea937dc0e15d81",
+      "md5": "76ec58639c0af27581c5305911565246",
+      "size": 4307588500,
+      "url": "https://ota.thecloverproject.com/onyx/4.2/CloverProject-4.2-20261207-OFFICIAL-onyx-GMS.zip",
+      "version": "4.2",
       "romtype": "official",
       "devicename": "POCO F7",
       "maintainer": "Kaveer",
       "os_sdk_level": 37,
-      "os_patch_level": "2026-11-05",
-      "ota_property_files": "payload_metadata.bin:4815:216734,payload.bin:4815:4313371413,payload_properties.txt:4313376286:156,apex_info.pb:2234:1542,care_map.pb:3823:925,metadata:69:701,metadata.pb:838:1348",
-      "ota_id": "0b0c54e13ec2a9a0"
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "payload_metadata.bin:4805:216329,payload.bin:4805:4307580141,payload_properties.txt:4307585004:156,apex_info.pb:2229:1542,care_map.pb:3818:920,metadata:69:701,metadata.pb:838:1343",
+      "ota_id": "78652c1ba7b6f21c"
     }
   ]
 }
