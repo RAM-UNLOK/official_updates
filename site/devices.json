@@ -57,6 +57,25 @@
     "changelog": "changelog_asteroids.txt"
   },
   {
+    "codename": "frogger",
+    "name": "Nothing Phone 4a",
+    "brand": "Nothing",
+    "maintainer": {
+      "name": "JassiV",
+      "githubUrl": "https://github.com/JassiV03"
+    },
+    "image": "images/devices/frogger.png",
+    "heroImage": "images/devices/download/frogger.png",
+    "released": true,
+    "version": "4.2",
+    "datetime": 1796892030,
+    "variants": [
+      "gms",
+      "vanilla"
+    ],
+    "changelog": "changelog_frogger.txt"
+  },
+  {
     "codename": "peridot",
     "name": "POCO F6 / Redmi Turbo 3",
     "brand": "Poco & Redmi",
@@ -195,22 +214,6 @@
     "datetime": null,
     "variants": [],
     "changelog": "changelog_Spacewar.txt"
-  },
-  {
-    "codename": "frogger",
-    "name": "Nothing Phone 4a",
-    "brand": "Nothing",
-    "maintainer": {
-      "name": "JassiV",
-      "githubUrl": "https://github.com/JassiV03"
-    },
-    "image": "images/devices/frogger.png",
-    "heroImage": "images/devices/download/frogger.png",
-    "released": false,
-    "version": null,
-    "datetime": null,
-    "variants": [],
-    "changelog": null
   },
   {
     "codename": "beryllium",
