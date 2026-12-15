@@ -1,0 +1,20 @@
+{
+  "response": [
+    {
+      "datetime": 1796892030,
+      "filename": "CloverProject-4.2-20261210-OFFICIAL-frogger-GMS.zip",
+      "id": "046a69952b12a31359cc39722f02c3dcc320369c0885b5e6ae4b576b80f5e7fe",
+      "md5": "51dc57064c7b0f8fe7869b588336682e",
+      "size": 2723175684,
+      "url": "https://ota.thecloverproject.com/frogger/4.2/CloverProject-4.2-20261210-OFFICIAL-frogger-GMS.zip",
+      "version": "4.2",
+      "romtype": "official",
+      "devicename": "Nothing Phone 4a",
+      "maintainer": "JassiV",
+      "os_sdk_level": 37,
+      "os_patch_level": "2026-12-05",
+      "ota_property_files": "payload_metadata.bin:4744:178499,payload.bin:4744:2723167506,payload_properties.txt:2723172308:156,apex_info.pb:2233:1515,care_map.pb:3795:902,metadata:69:699,metadata.pb:836:1349",
+      "ota_id": "26bc3639b9a776f6"
+    }
+  ]
+}
