@@ -1,6 +1,23 @@
 Highlights & Source Specific Changes:
 Status: Stable
 
+===== 20 December 2026 =====
+
+* Android 17 Mid-December Update (v4.3) with December security patch.
+* Added Launch guard: when on, apps can no longer launch other apps and links without permission.
+* Added Startup apps in Sprout to stop chosen apps from starting after a boot.
+* Added an "Allow with empty data" option in the permission handler.
+* Added a frosted-glass tint and optimized glass blur.
+* Added an option to ship Launcher3 in place of Pixel Launcher in GMS builds.
+* Bring back Ringer, Sound, and Volume Quick Settings tiles.
+* Fixed heads-up notifications showing a solid background in the open shade.
+* Rewrote the TrickyStore implementation to pass integrity better.
+* Apps now fall back to TEE keys when StrongBox has no attestation keys.
+* Allowed microG signature spoofing on user builds.
+* Reduced the rendering overhead of property hiding in apps.
+* Enabled full R8 optimization and speed compilation for Launcher3.
+* Various under-the-hood bug fixes, security improvements, and optimizations.
+
 ===== 04 December 2026 =====
 
 * Android 17 December Update (v4.2) with December security patch.
