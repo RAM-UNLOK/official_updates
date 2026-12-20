@@ -86,8 +86,8 @@
     "image": "images/devices/peridot.png",
     "heroImage": "images/devices/download/peridot.png",
     "released": true,
-    "version": "4.2",
-    "datetime": 1796399341,
+    "version": "4.3",
+    "datetime": 1797767243,
     "variants": [
       "gms",
       "vanilla"
