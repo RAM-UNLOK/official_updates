@@ -3,7 +3,9 @@
     "4.0"
   ],
   "ver_dirty_allowed": [
-    "4.1"
+    "4.1",
+    "4.2",
+    "4.3"
   ],
   "devices": {
     "asteroids": {

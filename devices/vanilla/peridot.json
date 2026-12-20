@@ -1,20 +1,20 @@
 {
   "response": [
     {
-      "datetime": 1796400956,
-      "filename": "CloverProject-4.2-20261204-OFFICIAL-peridot-VANILLA.zip",
-      "id": "d769917fcd2c8931fde9e3452a3807c68d828bad89d38baf3e162f9be45cbcb2",
-      "md5": "2c6ed0213f20e0f35b5b0d93c498e227",
-      "size": 2327057191,
-      "url": "https://ota.thecloverproject.com/peridot/4.2/CloverProject-4.2-20261204-OFFICIAL-peridot-VANILLA.zip",
-      "version": "4.2",
+      "datetime": 1797765721,
+      "filename": "CloverProject-4.3-20261220-OFFICIAL-peridot-VANILLA.zip",
+      "id": "7f4b0ebde1e16054c8dba09de3a4bd936870ac362879c3b68014ca471ce5262f",
+      "md5": "529435c28cca2673c0fcd73cf5594bdf",
+      "size": 2335060267,
+      "url": "https://ota.thecloverproject.com/peridot/4.3/CloverProject-4.3-20261220-OFFICIAL-peridot-VANILLA.zip",
+      "version": "4.3",
       "romtype": "official",
       "devicename": "POCO F6 / Redmi Turbo 3",
       "maintainer": "Farrukh2002",
       "os_sdk_level": 37,
       "os_patch_level": "2026-12-05",
-      "ota_property_files": "payload_metadata.bin:5245:192642,payload.bin:5245:2327048512,payload_properties.txt:2327053815:156,apex_info.pb:2357:1509,care_map.pb:3913:1285,metadata:69:717,metadata.pb:854:1455",
-      "ota_id": "6ccceb6c22bc14a8",
+      "ota_property_files": "payload_metadata.bin:5245:193158,payload.bin:5245:2335051588,payload_properties.txt:2335056891:156,apex_info.pb:2357:1509,care_map.pb:3913:1285,metadata:69:717,metadata.pb:854:1455",
+      "ota_id": "4d9a104cd2c9e1ec",
       "incrementals": [
         {
           "from": "067aad31a99b9215",
@@ -29,6 +29,13 @@
           "url": "https://ota.thecloverproject.com/peridot/incremental/CloverProject-4.2-OFFICIAL-peridot-VANILLA-0dd378dc-to-6ccceb6c.zip",
           "size": 178516127,
           "sha256": "340f825add9020cffeb383f3cfc9fa29f21f6c7881830163f9d31c0b5f728a11"
+        },
+        {
+          "from": "6ccceb6c22bc14a8",
+          "to": "4d9a104cd2c9e1ec",
+          "url": "https://ota.thecloverproject.com/peridot/incremental/CloverProject-4.3-OFFICIAL-peridot-VANILLA-6ccceb6c-to-4d9a104c.zip",
+          "size": 208207986,
+          "sha256": "738e252e375746eedad86432d31f2b4e0fec4e029c60c74c9c05b515f8ae1ae2"
         }
       ]
     }

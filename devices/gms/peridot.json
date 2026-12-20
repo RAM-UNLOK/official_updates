@@ -1,20 +1,20 @@
 {
   "response": [
     {
-      "datetime": 1796399341,
-      "filename": "CloverProject-4.2-20261204-OFFICIAL-peridot-GMS.zip",
-      "id": "9d564dc8902fcd1dd5f55fd72a6f64f150ad64efbc377f2377ec1279f21b12a4",
-      "md5": "65683a198e06158fa2471233f2a07bb9",
-      "size": 3298399260,
-      "url": "https://ota.thecloverproject.com/peridot/4.2/CloverProject-4.2-20261204-OFFICIAL-peridot-GMS.zip",
-      "version": "4.2",
+      "datetime": 1797767243,
+      "filename": "CloverProject-4.3-20261220-OFFICIAL-peridot-GMS.zip",
+      "id": "df0b970f54f4e6048d14d7c42468c1da289c6c2ddab214e809cc6b891f9ac636",
+      "md5": "a3652bdfeaaded26b5a1aad304b683aa",
+      "size": 3305236256,
+      "url": "https://ota.thecloverproject.com/peridot/4.3/CloverProject-4.3-20261220-OFFICIAL-peridot-GMS.zip",
+      "version": "4.3",
       "romtype": "official",
       "devicename": "POCO F6 / Redmi Turbo 3",
       "maintainer": "Farrukh2002",
       "os_sdk_level": 37,
       "os_patch_level": "2026-12-05",
-      "ota_property_files": "payload_metadata.bin:4985:208964,payload.bin:4985:3298390841,payload_properties.txt:3298395884:156,apex_info.pb:2353:1543,care_map.pb:3943:995,metadata:69:715,metadata.pb:852:1453",
-      "ota_id": "0c7257383d165991",
+      "ota_property_files": "payload_metadata.bin:4985:209590,payload.bin:4985:3305227837,payload_properties.txt:3305232880:156,apex_info.pb:2353:1543,care_map.pb:3943:995,metadata:69:715,metadata.pb:852:1453",
+      "ota_id": "061f10ce649ac0e4",
       "incrementals": [
         {
           "from": "5651ef3b3e837e27",
@@ -29,6 +29,13 @@
           "url": "https://ota.thecloverproject.com/peridot/incremental/CloverProject-4.2-OFFICIAL-peridot-GMS-2cd401bd-to-0c725738.zip",
           "size": 115518402,
           "sha256": "e2859e0f3f6be6775735e2734644bf0f1ea66008e603eb05e83e1cbb3c6cec6c"
+        },
+        {
+          "from": "0c7257383d165991",
+          "to": "061f10ce649ac0e4",
+          "url": "https://ota.thecloverproject.com/peridot/incremental/CloverProject-4.3-OFFICIAL-peridot-GMS-0c725738-to-061f10ce.zip",
+          "size": 176096565,
+          "sha256": "8cd88774f57e1408ac371c5c0f961e65d0835a99bb881da6881a69f845e3bcca"
         }
       ]
     }

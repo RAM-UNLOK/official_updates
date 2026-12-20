@@ -3,6 +3,18 @@ Build type: Stable
 Device: POCO F6 / Redmi Turbo 3
 Device maintainer: Farrukh2002
 
+===== 20 December 2026 =====
+
+* Fix UPI biometric setup by reporting StrongBox as unavailable, so apps use TEE keys.
+* Fix StrongBox KeyMint sessions closing after every command (credits @khargosxh18 ).
+* Revert remote key provisioning for KeyMint attestation keys.
+* Fix slow 5 GHz Wi-Fi in Indonesia and restore the stock Wi-Fi country code settings.
+* Raise the GPU floor to 353 MHz during blur rendering.
+* Lower the display idle timer from 2500 ms to 1500 ms.
+* Remove the mlipay, ATFWD, sensor calibration, Soter and TrustedUI services and blobs.
+* Disable dynamic minidump stack collection in the kernel.
+* Polish Ulquiorra Manager and fix dark mode, the charge limit slider and the app picker.
+
 ===== 04 December 2026 =====
 
 * Update the kernel to Linux 6.1.182 and merge the latest CLO tags.
